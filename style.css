@@ -1,0 +1,234 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #6B6E71;
+    line-height: 1.6;
+}
+
+h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 4rem;
+    letter-spacing: 2px;
+}
+
+h2, h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 1px;
+}
+header {
+    background-color: #393281;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+nav .logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 24px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+.hero {
+    background-image: linear-gradient(rgba(57,50,129,0.5), rgba(57,50,129,0.5)), url('images/ring-road-tour.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 5rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin: 15px 0 30px;
+}
+
+.search-bar {
+    background-color: white;
+    padding: 20px 30px;
+    border-radius: 8px;
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+    flex-wrap: wrap;
+    color: #6B6E71;
+}
+
+.search-bar label {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.85rem;
+    text-align: right;
+}
+
+.search-bar input {
+    margin-top: 5px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.search-bar button {
+    background-color: #393281;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    height: fit-content;
+}
+.about-us {
+    padding: 60px 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px 40px;
+    align-items: start;
+}
+
+.about-us h2 {
+    grid-column: 1 / -1;
+    font-size: 2rem;
+}
+
+.about-us > p {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.about-images {
+    grid-column: 2;
+    grid-row: 2 / 4;
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.about-images img {
+    width: 50%;
+    height: 10%;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.about-buttons {
+    grid-column: 1;
+    grid-row: 3;
+    align-self: start;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.about-buttons button {
+    background-color: #393281;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.about-buttons a {
+    color: #393281;
+    text-decoration: underline;
+}
+.tours {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.tours h2 {
+    font-size: 2rem;
+}
+
+.tours h3 {
+    font-weight: normal;
+    color: #6B6E71;
+    margin-bottom: 30px;
+}
+
+.tour-cards {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.tour-card {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    width: 260px;
+    text-align: center;
+}
+
+.tour-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+}
+
+.tour-card h4 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.2rem;
+    margin: 12px 15px 0 10px;
+}
+
+.tour-card button {
+    background-color: #393281;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-bottom: 0 15px 15px;
+}
+footer {
+    background-color: #393281;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+footer h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 0.95rem;
+}
