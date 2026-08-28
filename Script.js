@@ -1,9 +1,9 @@
 document.addEventListener("DOMContentLoaded", function () {
-    const bookButtons = document.querySelectorAll(".tour-card button, .search-bar button, .about-buttons button");
+    const searchBarButton = document.querySelector(".search-bar button");
 
-    bookButtons.forEach(button => {
-        button.addEventListener("click", function () {
+    if (searchBarButton) {
+        searchBarButton.addEventListener("click", function () {
             alert("Thank you for your interest! We'll be in touch soon.");
         });
-    });
+    }
 });
